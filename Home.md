@@ -4,6 +4,8 @@ Welcome to the getting-to-know-libusb wiki!
 - [[Device details]]
 - [[Working code]]
 
+### Steps 
+
 1. capture audio using libusb-1.0
 1. add wav header: `ffmpeg -f s16le -ac 2 -ar 48000 -i raw.pcm wav.wav`
 1. play audio: `vlc wav.wav`
