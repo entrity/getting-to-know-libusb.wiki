@@ -15,9 +15,9 @@ Welcome to the getting-to-know-libusb wiki!
 ```
 #define VID 0x0582
 #define PID 0x0073
-#define EPT 0x82 /* IN endpoint */
-#define ITF 2 /* interface */
-int alts_i = 1; /* alternate setting */
+#define EPT 0x82 /* IN endpoint : get from lsusb -v -d 0582:0073 */
+#define ITF 2 /* interface : get from my code debug(find_dev(VID, PID)) */
+int alts_i = 1; /* alternate setting : get from lsusb -v -d 0582:0073 */
 
 transfer->endpoint = EPT;
 ```
