@@ -2,6 +2,7 @@ Welcome to the getting-to-know-libusb wiki!
 
 - [[Hexdump]]
 - [[Device details]]
+- [[Edirol UA-25 details]]
 - [[Working code]]
 
 ### Steps 
